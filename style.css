@@ -1,0 +1,243 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: auto;
+}
+#nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    color: white;
+}
+.nav-content{
+    width: 350px;
+    height: 40px;
+
+}
+.nav-content ul{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 8px;
+    list-style: none;
+}
+
+#mid{
+    margin-top: 11px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height:600px;
+
+}
+#mid-container{
+    width: 100%;
+    height:570px ;
+    display: flex;
+    justify-content: space-between;
+    padding: 31px;
+    
+}
+#mid-city{
+    margin-top: 11px;
+    margin-left: 11px;
+    height: 45px;
+    width: 400px;
+    background-color: rgb(226, 218, 218);
+    border-radius: 15px;
+    padding: 7px;
+}
+#mid-city h1{
+    margin-top: 21px;
+    font-size: 50px;
+
+}
+#mid-now button{
+    margin-top: 21px;
+    margin-bottom: 11px;
+    height: 45px;
+    width: 170px;
+    background-color: rgb(226, 218, 218);
+    border-radius: 15px;
+}
+.mid-pickup button{
+    height: 55px;
+    width: 350px;
+    background-color: rgb(226, 218, 218);
+    border-radius: 15px;
+    text-align: start;
+    padding: 5px;
+    margin-top: 21px;
+    
+}
+#Dropoff{
+    margin-top: 11px;
+}
+#mid-price{
+    height: 60px;
+    width: 400px;
+    background-color: rgb(244, 240, 240);
+    margin-top: 21px;
+}
+#mid-price1{
+    height: 45px;
+    width: 100px;
+    background-color: rgb(0, 0, 0);
+    color: rgba(255, 255, 255, 0.792);
+    font-weight: 600;
+    margin: 3px;
+    border-radius: 9px;
+    text-align: center;
+}
+#mid-price2{
+    height: 45px;
+    width: 250px;
+    background-color: rgba(214, 203, 203, 0.608);
+    margin: 3px;
+    border-radius: 9px;
+    text-align: center;
+    font-size: medium;
+}
+#ready{
+    height: 500px;
+    width: 500px;
+    background-image: url("./bed.svg");
+    background-size: 500px;
+    background-repeat: no-repeat;
+}
+#ready-content{
+    width: 95%;
+    height: 80px;
+    margin-left: 11px;
+    margin-top: 520px;
+    background-color: rgba(159, 145, 145, 0.708);
+    background-blend-mode: soft-light;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 21px;
+}
+#ready-content p{
+    font-weight: 600;
+    margin-left: 7px;
+    color: whitesmoke;
+}
+#ready-content button{
+    height: 40px;
+    width: 120px;
+    border-radius: 15px;
+    margin-right: 9px;
+    background-color: white;
+    font-weight: 600;
+}
+#Explore{
+    margin-top: 21px;
+    width: 100%;
+    height: 50px;
+    padding: 6px;
+
+}
+#Explore h1{
+    margin-left: 31px;
+}
+#Explore-container{
+    margin-top: 21px;
+    width: 100%;
+    height: 145px;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 7px;
+   
+}
+.Explore-content{
+   width: 30%;
+   height: 120px;
+   display: flex;
+   justify-content: space-between;
+   border-radius: 16px;
+   margin-top: 8px;
+   background-color: rgba(236, 228, 228, 0.934);
+   
+   
+
+}
+
+.Explore-text{
+   margin-top: 11px; 
+   margin-left: 6px;
+}
+.Explore-text h3{
+margin-bottom: 6px;
+}
+
+.Explore-text button{
+    margin-top: 6px;
+    margin-left: 21px;
+    height: 30px;
+    width: 80px;
+    border-radius:11px ;
+    border: none; 
+    background-color: rgba(200, 191, 191, 0.923);
+}
+#Explore-container1{
+    width: 100%;
+    height: 145px;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 15px;
+    padding: 6px;   
+}
+#log{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 11px;
+    margin-top: 21px;
+}
+#log-content{
+     width: 50%;
+    height: 320px;
+    text-align:center;
+    margin-top: 21px;
+    
+
+}
+#log-content h1{
+    margin-top: 51px;
+    font-size: 40px;
+    margin-left:51px ;
+    
+}
+#log-content p{
+    margin-top: 31px;
+    text-align: start;
+    margin-left: 120px;
+    font-size: 20px;
+    font-weight: 400;
+}
+#log-content input{
+    margin-top: 41px;
+    width: 250px;
+    height: 50px;
+    font-size: medium;
+    font-weight: 600;
+    border-radius: 11px;
+    text-align: center;
+    
+}
+#in1{
+    background-color: black;
+    color: white;
+
+}
+
+
+
+
+
